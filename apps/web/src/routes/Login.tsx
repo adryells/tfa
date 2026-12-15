@@ -54,8 +54,8 @@ function Login() {
       } else {
         navigate("/admin", { state: { permited: true } });
       }
-    } catch (error: Error | any) {
-      console.error("Ocorreu um erro:", error.message);
+    } catch (error) {
+      console.error("Ocorreu um erro:", error instanceof Error ? error.message : String(error));
     }
   };
 

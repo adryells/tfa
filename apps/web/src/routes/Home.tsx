@@ -91,8 +91,8 @@ function Home() {
       setNewAnime(null);
       setAnimes(animes_items);
       setJustArrived(false);
-    } catch (error: Error | any) {
-      console.error("Ocorreu um erro:", error.message);
+    } catch (error) {
+      console.error("Ocorreu um erro:", error instanceof Error ? error.message : String(error));
     }
   };
 
@@ -151,8 +151,8 @@ function Home() {
       setJustArrived(false);
       setAnimes([]);
       setNewAnime(result);
-    } catch (error: Error | any) {
-      console.error("Ocorreu um erro:", error.message);
+    } catch (error) {
+      console.error("Ocorreu um erro:", error instanceof Error ? error.message : String(error));
     }
   };
 
@@ -218,8 +218,8 @@ function Home() {
       if (!success) {
         alert("Um erro desconhecido");
       }
-    } catch (error: Error | any) {
-      console.error("Ocorreu um erro:", error.message);
+    } catch (error) {
+      console.error("Ocorreu um erro:", error instanceof Error ? error.message : String(error));
     }
 
     closeModal();

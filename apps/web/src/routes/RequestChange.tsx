@@ -62,8 +62,8 @@ function RequestChanges() {
         response_json["data"]["RequestChange"]["requestChanges"]["items"];
 
       setRequestChanges(request_change_items);
-    } catch (error: Error | any) {
-      console.error("Ocorreu um erro:", error.message);
+    } catch (error) {
+      console.error("Ocorreu um erro:", error instanceof Error ? error.message : String(error));
     }
   };
 
@@ -112,8 +112,8 @@ function RequestChanges() {
       if (!res.ok) {
         throw new Error("Erro na chamada da API");
       }
-    } catch (error: Error | any) {
-      console.error("Ocorreu um erro:", error.message);
+    } catch (error) {
+      console.error("Ocorreu um erro:", error instanceof Error ? error.message : String(error));
     }
   };
 

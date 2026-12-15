@@ -35,7 +35,7 @@ mutation Estimate {
 
 ## Local development
 
-Use Python 3.10, Poetry, PostgreSQL client development headers, Docker Compose, Node.js and npm. The commands below run only PostgreSQL in Docker. Reserve local port 5432 for this disposable instance. The [Compose file](docker-compose.yml) contains development credentials. Keep it on a trusted development machine.
+Use Python 3.11–3.13, Poetry, PostgreSQL client development headers, Docker Compose, Node.js 22.13+ or 24 and npm. The commands below run only PostgreSQL in Docker. Reserve local port 5432 for this disposable instance. The [Compose file](docker-compose.yml) contains development credentials. Keep it on a trusted development machine.
 
 From the repository root, start PostgreSQL and wait until it accepts connections.
 

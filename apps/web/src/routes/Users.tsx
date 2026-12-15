@@ -62,8 +62,8 @@ function Users() {
       const user_items = response_json["data"]["User"]["users"]["items"];
 
       setUsers(user_items);
-    } catch (error: Error | any) {
-      console.error("Ocorreu um erro:", error.message);
+    } catch (error) {
+      console.error("Ocorreu um erro:", error instanceof Error ? error.message : String(error));
     }
   };
 
@@ -145,8 +145,8 @@ function Users() {
       }
 
       closeModal();
-    } catch (error: Error | any) {
-      console.error("Ocorreu um erro:", error.message);
+    } catch (error) {
+      console.error("Ocorreu um erro:", error instanceof Error ? error.message : String(error));
     }
   };
 

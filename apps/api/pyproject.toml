@@ -3,29 +3,27 @@ name = "api"
 version = "0.1.0"
 description = ""
 authors = ["Adryellsz <adryellpaulo@gmail.com>"]
-readme = "README.md"
 
 [tool.poetry.dependencies]
-python = "^3.10"
+python = ">=3.11,<3.14"
 faker = "^19.2.0"
-fastapi = "^0.100.0"
+fastapi = "^0.168.1"
 graphene = "^3.2.2"
-graphene-sqlalchemy = "3.0.0b4"
+graphene-sqlalchemy = "3.0.0rc2"
 loguru = "^0.7.0"
 psycopg2 = "^2.9.6"
 pydantic = {extras = ["email"], version = "^2.1.1"}
 python-dotenv = "^1.0.0"
 requests = "^2.31.0"
-sqlalchemy = "1.4.48"
-uvicorn = "^0.23.1"
-pytest = "^7.4.0"
+sqlalchemy = "^1.4.54"
+uvicorn = ">=0.41,<1"
+pytest = "^9.0.3"
 sqlalchemy-utils = "^0.41.1"
-httpx = "^0.24.1"
+httpx = "^0.28.1"
 starlette-graphene3 = "0.6.0"
 sqlalchemy-easy-softdelete = "^0.8.2"
 pytest-xdist = "^3.3.1"
-redis = {extras = ["asyncio"], version = "^5.2.0"}
-aioredis = "^2.0.1"
+redis = "^5.2.0"
 
 
 [build-system]
